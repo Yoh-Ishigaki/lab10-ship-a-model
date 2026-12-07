@@ -1,0 +1,17 @@
+{
+  "model_version": "v0001",
+  "model_type": "logistic_regression",
+  "seed": 42,
+  "data_fingerprint": "15f192dfb4651471e8a41ad5613469c3871b1a4f4f5a6fcddebe6bf37b485cac",
+  "test_rows": 1200,
+  "threshold": 0.5,
+  "test_metrics": {
+    "accuracy": 0.8241666666666667,
+    "precision": 0.6129032258064516,
+    "recall": 0.8178807947019867,
+    "f1": 0.700709219858156
+  },
+  "false_negatives": 55,
+  "false_positives": 156,
+  "test_scored_once": true
+}

@@ -1,0 +1,36 @@
+{
+  "model_type": "logistic_regression",
+  "settings": {
+    "logistic_c": 10.0
+  },
+  "seed": 42,
+  "data_fingerprint": "15f192dfb4651471e8a41ad5613469c3871b1a4f4f5a6fcddebe6bf37b485cac",
+  "validation_metrics": {
+    "accuracy": 0.81,
+    "precision": 0.5889423076923077,
+    "recall": 0.8112582781456954,
+    "f1": 0.6824512534818942
+  },
+  "threshold": 0.5,
+  "intended_use": "Predict whether a bike-share station will run empty during the next hour.",
+  "version": "v0002",
+  "model_file": "model.joblib",
+  "sha256": "9f104b1a0ed48289f886f862ad5879a451ab6d0b97bf4f3f9b4c8219102088f8",
+  "baseline_metrics": {
+    "accuracy": 0.7483333333333333,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "library_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0",
+    "pytest": "9.2.0",
+    "ruff": "0.14.10"
+  },
+  "library_versions_note": "Pinned project versions; confirm against pip freeze in the submission environment."
+}

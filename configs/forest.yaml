@@ -1,0 +1,8 @@
+seed: 42
+model_type: random_forest
+logistic_c: 1.0
+forest_n_estimators: 300
+forest_max_depth: 12
+threshold: 0.5
+runs_dir: runs
+registry_dir: registry

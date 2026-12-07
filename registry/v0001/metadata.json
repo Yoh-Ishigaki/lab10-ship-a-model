@@ -1,0 +1,53 @@
+{
+  "model_type": "logistic_regression",
+  "settings": {
+    "logistic_c": 1.0
+  },
+  "seed": 42,
+  "data_fingerprint": "15f192dfb4651471e8a41ad5613469c3871b1a4f4f5a6fcddebe6bf37b485cac",
+  "validation_metrics": {
+    "accuracy": 0.81,
+    "precision": 0.5889423076923077,
+    "recall": 0.8112582781456954,
+    "f1": 0.6824512534818942
+  },
+  "threshold": 0.5,
+  "intended_use": "Predict whether a bike-share station will run empty during the next hour.",
+  "version": "v0001",
+  "model_file": "model.joblib",
+  "sha256": "f3462f9338a0d3ec8ab0eb744b6d37e91bd73c7435e9ac6636344418291a43a1",
+  "baseline_metrics": {
+    "accuracy": 0.7483333333333333,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "library_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "joblib": "1.5.3",
+    "PyYAML": "6.0.3",
+    "gradio": "6.33.0",
+    "pytest": "9.2.0",
+    "ruff": "0.14.10"
+  },
+  "test_evaluation": {
+    "model_version": "v0001",
+    "model_type": "logistic_regression",
+    "seed": 42,
+    "data_fingerprint": "15f192dfb4651471e8a41ad5613469c3871b1a4f4f5a6fcddebe6bf37b485cac",
+    "test_rows": 1200,
+    "threshold": 0.5,
+    "test_metrics": {
+      "accuracy": 0.8241666666666667,
+      "precision": 0.6129032258064516,
+      "recall": 0.8178807947019867,
+      "f1": 0.700709219858156
+    },
+    "false_negatives": 55,
+    "false_positives": 156,
+    "test_scored_once": true
+  },
+  "library_versions_note": "Pinned project versions; confirm against pip freeze in the submission environment."
+}

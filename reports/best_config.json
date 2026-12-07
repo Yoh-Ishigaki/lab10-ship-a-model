@@ -1,0 +1,17 @@
+{
+  "run_type": "model",
+  "experiment": 2,
+  "model_type": "logistic_regression",
+  "settings": {
+    "logistic_c": 1.0
+  },
+  "seed": 42,
+  "data_fingerprint": "15f192dfb4651471e8a41ad5613469c3871b1a4f4f5a6fcddebe6bf37b485cac",
+  "code_version": "87a8d57f30c470ff926e05189ae0966931fedc88",
+  "validation_metrics": {
+    "accuracy": 0.81,
+    "precision": 0.5889423076923077,
+    "recall": 0.8112582781456954,
+    "f1": 0.6824512534818942
+  }
+}

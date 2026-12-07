@@ -1,0 +1,43 @@
+StationWatch application evidence
+=================================
+
+Selected deployment version: registry/v0001
+Local address: http://127.0.0.1:7860
+
+1. Startup line
+---------------
+Captured from the successful local terminal launch:
+StationWatch ready | model=v0001 | address=http://127.0.0.1:7860
+
+2. Successful prediction
+------------------------
+Inputs in feature order (hour, weekday, temp_c, rain_mm, capacity, bikes_now,
+event_nearby, minutes_since_restock):
+14, 2, 14, 0, 23, 12, 0, 360
+
+Observed Gradio output:
+No empty-station warning
+Estimated chance of running empty in the next hour: 12.6%
+Decision threshold: 50%
+
+3. Out-of-range input
+---------------------
+Input used: hour=23; all other inputs left at the valid sample values.
+Observed Gradio validation message:
+Input error: hour must be between 5 and 22 for this Lab 10 dataset.
+
+4. Missing model version
+------------------------
+Command run from the repository root (with the lab environment active):
+set "MODEL_ROOT=registry"
+set "MODEL_VERSION=v9999"
+set "PYTHONPATH=src"
+python -m stationwatch.serve
+
+Observed startup error (the app exits instead of showing a Python traceback):
+StationWatch startup error: Model version 'v9999' was not found in 'registry'.
+Available versions: v0001, v0002.
+
+Note: The successful launch and two Gradio results above were captured from the
+student's local run/screenshots. The missing-version message was verified by
+running the same startup path with MODEL_VERSION=v9999.
